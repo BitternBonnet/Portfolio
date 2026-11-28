@@ -1,0 +1,115 @@
+body {
+    background-color: rgb(55, 68, 31);
+    color:rgb(255, 255, 235);
+
+    font-family: "Faculty Glyphic", serif;
+    font-size: 14px;
+}
+
+h1, h2 {
+    font-family: 'Amarante', "Faculty Glyphic", Verdana, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    padding: 5px;
+    margin: 0px;
+}
+
+hr {
+    height: 5px;
+    border-width: 0px;
+    background-color: rgb(99, 85, 57);
+}
+
+a {
+  color: inherit; 
+  text-decoration: inherit; 
+  height: 100%;
+}
+
+a:hover {
+    border-color:rgb(255, 255, 235);
+}
+
+.project-card img {
+    width: 12vw !important;
+    aspect-ratio: 1;
+}
+
+.main-content img {
+    width: 35vw !important;
+    aspect-ratio: 3/4;
+}
+
+.side-content img {
+    width: 100% !important;
+    aspect-ratio: 3/4;
+}
+
+.project-card-collection {
+    gap: 2%;
+}
+
+.card-collection {
+    display: flex;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+.card {
+    flex: 1;
+    border-width: 10px;
+    border-color: rgb(99, 85, 57);
+    border-radius: 5px;
+    border-style: double;
+    background-color: darkolivegreen;
+    padding: 5px;
+    margin: 5px;
+    display: flex;
+    height: 100%;
+    gap: 2%;
+}
+
+.card-content-column {
+    padding: 5px;
+    margin: 5px;
+}
+
+.card-content-column img {
+    width: min-content;
+}
+
+.main-content {
+    flex: 3;
+}
+
+.side-content {
+    flex: 1;
+    height: 50%;
+    padding-top: 12%;
+}   
+
+.side-content .card:hover { 
+    border-color:rgb(255, 255, 235);
+}    
+
+.footer {
+    text-align: center;
+}
+
+#main-fashion-content {
+    width: 100%;
+}
+
+.amarante-regular {
+  font-family: "Amarante", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.faculty-glyphic-regular {
+  font-family: "Faculty Glyphic", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
