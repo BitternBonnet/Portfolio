@@ -25,11 +25,14 @@ hr {
 a {
   color: inherit; 
   text-decoration: inherit; 
-  height: 100%;
 }
 
 a:hover {
     border-color:rgb(255, 255, 235);
+}
+
+.project-card {
+    display: inline !important
 }
 
 .project-card img {
@@ -66,9 +69,12 @@ a:hover {
     background-color: darkolivegreen;
     padding: 5px;
     margin: 5px;
-    display: flex;
-    height: 100%;
     gap: 2%;
+    display: flex;
+}
+
+.card-content {
+    display: flex;
 }
 
 .card-content-column {
